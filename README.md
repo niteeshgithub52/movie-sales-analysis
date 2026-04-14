@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎬 Movie Sales Analysis Dashboard
 
 ## 📊 Overview
@@ -22,3 +23,7 @@ This project analyzes movie data using Power BI to uncover insights related to r
 
 ## 👨‍💻 Author
 Mallela Niteesh Kumar
+=======
+# movie-sales-analysis
+Power BI dashboard analyzing movie sales, revenue trends, genres, and ratings
+>>>>>>> b78217b2a7587776c6939cec75dc6fed437f273a
