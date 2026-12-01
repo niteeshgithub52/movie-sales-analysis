@@ -1,29 +1,25 @@
-<<<<<<< HEAD
-# 🎬 Movie Sales Analysis Dashboard
+# Movie Sales & Genre Analytics
 
-## 📊 Overview
-This project analyzes movie data using Power BI to uncover insights related to revenue, ratings, genres, and trends.
+Power BI portfolio project exploring movie revenue, ratings, genres and time trends.
 
-## 🚀 Key Insights
-- 2016 recorded the highest box office revenue
-- Action & Adventure genres generated the most revenue
-- IMDb ratings remained stable around 6.5–7.0
-- Top movies like Star Wars and Avatar dominated revenue
+## Business questions
 
-## 📈 Features
-- Time trend analysis
-- Genre insights
-- Top performers analysis
-- Correlation analysis
+- Which years and genres generate the most revenue?
+- Which titles are top performers?
+- How do ratings and revenue relate?
 
-## 🛠 Tools Used
-- Power BI
-- DAX
-- Power Query
+## Tools and workflow
 
-## 👨‍💻 Author
-Mallela Niteesh Kumar
-=======
-# movie-sales-analysis
-Power BI dashboard analyzing movie sales, revenue trends, genres, and ratings
->>>>>>> b78217b2a7587776c6939cec75dc6fed437f273a
+Power BI, Power Query and DAX. Prepare the movie dataset, build measures, and visualize time trends, genre performance and correlations.
+
+## Reported findings
+
+The original project documentation reports that 2016 had the highest revenue, Action and Adventure were leading genres, and IMDb ratings were generally around 6.5–7.0. Star Wars and Avatar were highlighted as top performers. These findings are dataset-specific and have not been independently recalculated.
+
+## Reproduce
+
+Open the available report in Power BI Desktop, inspect data source settings, refresh using the appropriate dataset and review measures and filters. If only report exports are available, use them to inspect the results.
+
+## Author
+
+Mallela Niteesh Kumar · [Portfolio](https://niteeshgithub52.github.io/niteesh-portfolio/)
